@@ -6,3 +6,4 @@ Bu layihədə tədbirin planını hazırlayırıq.
 - Məkan seçmək
 - Tədbirin tarixini müəyyənləşdirmək
 - İştirakçılara məlumat vermək
+- Qeydiyyat tarixini müəyyənləşdirmək
